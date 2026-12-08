@@ -3,7 +3,7 @@
 Web & interactive designer in New York.  
 Independent practice (**[Alpine Research](https://roomjudge.com)**) · Board & Web Lead, **[Seed Artists](https://seedartists.org)** · M.A. & B.A. Chemistry, Wesleyan University.
 
-I design websites, interactive tools, and visual explainers, and I write the code myself, from first layout to launch.  
+I design websites, interactive tools, and visual explainers, and I build them myself, from first layout to launch.  
 **Case studies:** [oliverjcho.com/work](https://oliverjcho.com/work) · **Selected works:** [oliverjcho.com](https://oliverjcho.com)
 
 #### Selected Live Work
@@ -15,11 +15,11 @@ I design websites, interactive tools, and visual explainers, and I write the cod
 | **Sucúa & Upano Valley** | Bilingual EN/ES 3D Copernicus terrain & field audio | [oliverjcho.com/amazon](https://oliverjcho.com/amazon/) |
 | **Touch Grass** | Split-screen anatomical & sensory physics model | [oliverjcho.com/touch-grass](https://oliverjcho.com/touch-grass/) |
 | **New York Analects** | Dark-mode serif editorial reader & typography study | [oliverjcho.com/analects](https://oliverjcho.com/analects/) |
-| **Seed Artists** | Nonprofit web ops, WooCommerce/Stripe store & campaign assets | [seedartists.org](https://seedartists.org) |
+| **Seed Artists** | Nonprofit site upkeep, WooCommerce/Stripe store & campaign assets | [seedartists.org/store](https://seedartists.org/store/) |
 
 #### Research & Publications
 
-- **Protein Science (2024)**, Co-author — *Heat-induced chemical and structural changes to a computationally designed miniprotein* · [DOI](https://doi.org/10.1002/pro.4991)
+- **Protein Science (2024)**, Co-author — *Heat-induced structural and chemical changes to a computationally designed miniprotein* · [DOI](https://doi.org/10.1002/pro.4991)
 - **M.A. Thesis (2023)**, Wesleyan — *Engineering Away Unintended Heterogeneity in a Computationally Designed Miniprotein* · [DOI](https://doi.org/10.14418/wes01.2.384)
 
 ---
