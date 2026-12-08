@@ -1,7 +1,7 @@
 ### Oliver J. Cho
 
 Web & interactive designer in New York.  
-Independent practice (**[Alpine Research](https://roomjudge.com)**) · Board & Web Lead, **[Seed Artists](https://seedartists.org)** · M.A. & B.A. Chemistry, Wesleyan University.
+Independent practice (**[Alpine Research](https://roomjudge.com)**) · Projects & Technology, **[Seed Artists](https://seedartists.org)** · M.A. & B.A. Chemistry, Wesleyan University.
 
 I design websites, interactive tools, and visual explainers, and I build them myself, from first layout to launch.  
 **Case studies:** [oliverjcho.com/work](https://oliverjcho.com/work) · **Selected works:** [oliverjcho.com](https://oliverjcho.com)
