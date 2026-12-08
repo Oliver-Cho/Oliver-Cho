@@ -4,7 +4,7 @@ Web & interactive product designer in New York.
 Founder, **[Alpine Research](https://roomjudge.com)** · Board & Web Lead, **[Seed Artists](https://seedartists.org)** · M.A. & B.A. Chemistry, Wesleyan University.
 
 I design and ship editorial websites, scientific visual explainers, and interactive web applications from visual direction and typography through production launch.  
-**Case studies:** [oliverjcho.com/work](https://oliverjcho.com/work) · **All 25 works:** [oliverjcho.com](https://oliverjcho.com)
+**Case studies:** [oliverjcho.com/work](https://oliverjcho.com/work) · **Selected works:** [oliverjcho.com](https://oliverjcho.com)
 
 #### Selected Live Work
 
