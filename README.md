@@ -1,9 +1,9 @@
 ### Oliver J. Cho
 
-Web & interactive product designer in New York.  
-Founder, **[Alpine Research](https://roomjudge.com)** · Board & Web Lead, **[Seed Artists](https://seedartists.org)** · M.A. & B.A. Chemistry, Wesleyan University.
+Web & interactive designer in New York.  
+Independent studio (**[Alpine Research](https://roomjudge.com)**) · Board & Web Lead, **[Seed Artists](https://seedartists.org)** · M.A. & B.A. Chemistry, Wesleyan University.
 
-I design and ship editorial websites, scientific visual explainers, and interactive web applications from visual direction and typography through production launch.  
+I design and build custom websites, interactive tools, and visual explainers from typography and layout through production launch.  
 **Case studies:** [oliverjcho.com/work](https://oliverjcho.com/work) · **Selected works:** [oliverjcho.com](https://oliverjcho.com)
 
 #### Selected Live Work
@@ -15,7 +15,7 @@ I design and ship editorial websites, scientific visual explainers, and interact
 | **Sucúa & Upano Valley** | Bilingual EN/ES 3D Copernicus terrain & field audio | [oliverjcho.com/amazon](https://oliverjcho.com/amazon/) |
 | **Touch Grass** | Split-screen anatomical & sensory physics model | [oliverjcho.com/touch-grass](https://oliverjcho.com/touch-grass/) |
 | **New York Analects** | Dark-mode serif editorial reader & typography study | [oliverjcho.com/analects](https://oliverjcho.com/analects/) |
-| **Seed Artists** | Nonprofit web presence, WooCommerce/Stripe store & brand | [seedartists.org](https://seedartists.org) |
+| **Seed Artists** | Nonprofit web ops, WooCommerce/Stripe store & campaign assets | [seedartists.org](https://seedartists.org) |
 
 #### Research & Publications
 
