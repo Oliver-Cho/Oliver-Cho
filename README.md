@@ -12,8 +12,8 @@ I design and direct the work and use AI tools heavily to build it; I'm responsib
 | Project | Focus |
 | :--- | :--- |
 | **[RoomJudge](https://roomjudge.com)** | Product site and web app: a live floorplan home page, a daily puzzle, and a 2D and 3D room planner |
-| **[Seed Artists](https://oliverjcho.com/work/seed-artists)** | Fundraiser store (WooCommerce, card and PayPal), new pages and a site-wide restyle for a jazz nonprofit |
-| **[Dialed](https://dialed.oliverjcho.com)** | Coffee brewing simulator: plain taste feedback on a live chart, with the research linked underneath |
+| **[Seed Artists](https://oliverjcho.com/work/seed-artists)** | Fundraiser store (WooCommerce, card and PayPal), new pages, and a site-wide restyle for a jazz nonprofit |
+| **[Dialed](https://dialed.oliverjcho.com)** | Coffee-brewing simulator: plain taste feedback on a live chart, with the research linked underneath |
 
 #### Earlier
 
@@ -21,7 +21,7 @@ I design and direct the work and use AI tools heavily to build it; I'm responsib
 
 #### Research & Publications
 
-- **Protein Science (2024)**, Co-author — *Heat-induced structural and chemical changes to a computationally designed miniprotein* · [DOI](https://doi.org/10.1002/pro.4991)
+- **Protein Science (2024)**, co-author — *Heat-induced structural and chemical changes to a computationally designed miniprotein* · [DOI](https://doi.org/10.1002/pro.4991)
 - **M.A. Thesis (2023)**, Wesleyan — *Engineering Away Unintended Heterogeneity in a Computationally Designed Miniprotein* · [DOI](https://doi.org/10.14418/wes01.2.384)
 
 ---
