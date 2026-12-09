@@ -4,18 +4,18 @@ Web & interactive designer in New York.
 Independent practice (**[Alpine Research](https://roomjudge.com)**) · Projects & Technology, **[Seed Artists](https://seedartists.org)** · M.A. & B.A. Chemistry, Wesleyan University.
 
 I design websites, interactive tools, and visual explainers, and I build them myself, from first layout to launch.  
-**Case studies:** [oliverjcho.com/work](https://oliverjcho.com/work) · **Selected works:** [oliverjcho.com](https://oliverjcho.com)
+**Selected work:** [oliverjcho.com/work](https://oliverjcho.com/work) · **Everything else:** [oliverjcho.com](https://oliverjcho.com)
 
 #### Selected Live Work
 
 | Project | Focus |
 | :--- | :--- |
-| **[RoomJudge](https://roomjudge.com)** | 2D/3D spatial layout studio, editorial guides & schematics |
-| **[Dialed](https://dialed.oliverjcho.com)** | Physical-chemistry brewing simulator & live taste map |
-| **[Sucúa & Upano Valley](https://oliverjcho.com/amazon/)** | Bilingual EN/ES 3D Copernicus terrain & field audio |
-| **[Touch Grass](https://oliverjcho.com/touch-grass/)** | Split-screen anatomical & sensory physics model |
-| **[New York Analects](https://oliverjcho.com/analects/)** | Dark-mode serif editorial reader & typography study |
-| **[Seed Artists](https://seedartists.org/store/)** | Nonprofit site upkeep, WooCommerce/Stripe store & campaign assets |
+| **[RoomJudge](https://roomjudge.com)** | Product site & web app: 2D/3D room planner, 15 illustrated guides |
+| **[Seed Artists store](https://seedartists.org/store/)** | Jazz nonprofit's fundraiser store (WooCommerce, Stripe), pages & upkeep |
+| **[Dialed](https://dialed.oliverjcho.com)** | Coffee brewing simulator built on 26 cited sources |
+| **[Sucúa & Upano Valley](https://oliverjcho.com/amazon/)** | Bilingual EN/ES 3D map story on satellite terrain, with field audio |
+| **[New York Analects](https://oliverjcho.com/analects/)** | Confucius in today's New York voice, typeset as a book |
+| **[Bike share, by the year](https://oliverjcho.com/bikeshare/)** | What a year of bike share costs, drawn on a real street map |
 
 #### Research & Publications
 
