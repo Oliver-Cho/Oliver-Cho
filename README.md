@@ -1,9 +1,10 @@
 ### Oliver J. Cho
 
 Web & interactive designer in New York.  
-Independent practice (**[Alpine Research](https://roomjudge.com)**) · Projects & Technology, **[Seed Artists](https://seedartists.org)** · M.A. & B.A. Chemistry, Wesleyan University.
+Independent practice (**[Alpine Research](https://roomjudge.com)**) · Projects & Technology (volunteer), **[Seed Artists](https://seedartists.org)** · M.A. & B.A. Chemistry, Wesleyan University.
 
-I design websites, interactive tools, and visual explainers, and I build them myself, from first layout to launch.  
+I design websites, interactive tools, and visual explainers and build them through to launch.  
+I design and direct the work and use AI tools heavily to build it; I'm responsible for every decision and the result.  
 **Selected work:** [oliverjcho.com/work](https://oliverjcho.com/work) · **Everything else:** [oliverjcho.com](https://oliverjcho.com)
 
 #### Selected Live Work
@@ -16,6 +17,10 @@ I design websites, interactive tools, and visual explainers, and I build them my
 | **[Sucúa & Upano Valley](https://oliverjcho.com/amazon/)** | Bilingual EN/ES 3D map story on satellite terrain, with field audio |
 | **[New York Analects](https://oliverjcho.com/analects/)** | Confucius in today's New York voice, typeset as a book |
 | **[Bike share, by the year](https://oliverjcho.com/bikeshare/)** | What a year of bike share costs, drawn on a real street map |
+
+#### Earlier
+
+- **[Reactime](https://github.com/open-source-labs/reactime) v24 (2024)**, team open-source project at Codesmith — four of us added an accessibility view to this React debugging extension; my part was reading the page's accessibility tree through Chrome's debugger API at each state change · [release article](https://javascript.plainenglish.io/relaunching-reactime-updates-and-a-new-accessibility-feature-1f0fd3a5bd8c)
 
 #### Research & Publications
 
