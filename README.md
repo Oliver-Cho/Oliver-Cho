@@ -8,14 +8,14 @@ I design websites, interactive tools, and visual explainers, and I build them my
 
 #### Selected Live Work
 
-| Project | Focus | Live |
-| :--- | :--- | :--- |
-| **RoomJudge** | 2D/3D spatial layout studio, editorial guides & schematics | [roomjudge.com](https://roomjudge.com) |
-| **Dialed** | Physical-chemistry brewing simulator & live taste map | [dialed.oliverjcho.com](https://dialed.oliverjcho.com) |
-| **Sucúa & Upano Valley** | Bilingual EN/ES 3D Copernicus terrain & field audio | [oliverjcho.com/amazon](https://oliverjcho.com/amazon/) |
-| **Touch Grass** | Split-screen anatomical & sensory physics model | [oliverjcho.com/touch-grass](https://oliverjcho.com/touch-grass/) |
-| **New York Analects** | Dark-mode serif editorial reader & typography study | [oliverjcho.com/analects](https://oliverjcho.com/analects/) |
-| **Seed Artists** | Nonprofit site upkeep, WooCommerce/Stripe store & campaign assets | [seedartists.org/store](https://seedartists.org/store/) |
+| Project | Focus |
+| :--- | :--- |
+| **[RoomJudge](https://roomjudge.com)** | 2D/3D spatial layout studio, editorial guides & schematics |
+| **[Dialed](https://dialed.oliverjcho.com)** | Physical-chemistry brewing simulator & live taste map |
+| **[Sucúa & Upano Valley](https://oliverjcho.com/amazon/)** | Bilingual EN/ES 3D Copernicus terrain & field audio |
+| **[Touch Grass](https://oliverjcho.com/touch-grass/)** | Split-screen anatomical & sensory physics model |
+| **[New York Analects](https://oliverjcho.com/analects/)** | Dark-mode serif editorial reader & typography study |
+| **[Seed Artists](https://seedartists.org/store/)** | Nonprofit site upkeep, WooCommerce/Stripe store & campaign assets |
 
 #### Research & Publications
 
