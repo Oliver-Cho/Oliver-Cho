@@ -11,12 +11,9 @@ I design and direct the work and use AI tools heavily to build it; I'm responsib
 
 | Project | Focus |
 | :--- | :--- |
-| **[RoomJudge](https://roomjudge.com)** | Product site & web app: 2D/3D room planner, 15 illustrated guides |
-| **[Seed Artists store](https://seedartists.org/store/)** | Jazz nonprofit's fundraiser store (WooCommerce, Stripe), pages & upkeep |
-| **[Dialed](https://dialed.oliverjcho.com)** | Coffee brewing simulator built on 26 cited sources |
-| **[Sucúa & Upano Valley](https://oliverjcho.com/amazon/)** | Bilingual EN/ES 3D map story on satellite terrain, with field audio |
-| **[New York Analects](https://oliverjcho.com/analects/)** | Confucius in today's New York voice, typeset as a book |
-| **[Bike share, by the year](https://oliverjcho.com/bikeshare/)** | What a year of bike share costs, drawn on a real street map |
+| **[RoomJudge](https://roomjudge.com)** | Product site and web app: a live floorplan home page, a daily puzzle, and a 2D and 3D room planner |
+| **[Seed Artists](https://oliverjcho.com/work/seed-artists)** | Fundraiser store (WooCommerce, Stripe), site pages and a phone pass for a jazz nonprofit |
+| **[Dialed](https://dialed.oliverjcho.com)** | Coffee brewing simulator: plain taste feedback on a live chart, with the research linked underneath |
 
 #### Earlier
 
