@@ -12,7 +12,7 @@ I design and direct the work and use AI tools heavily to build it; I'm responsib
 | Project | Focus |
 | :--- | :--- |
 | **[RoomJudge](https://roomjudge.com)** | Product site and web app: a live floorplan home page, a daily puzzle, and a 2D and 3D room planner |
-| **[Seed Artists](https://oliverjcho.com/work/seed-artists)** | Fundraiser store (WooCommerce, Stripe), site pages and a phone pass for a jazz nonprofit |
+| **[Seed Artists](https://oliverjcho.com/work/seed-artists)** | Fundraiser store (WooCommerce, card and PayPal), new pages and a site-wide restyle for a jazz nonprofit |
 | **[Dialed](https://dialed.oliverjcho.com)** | Coffee brewing simulator: plain taste feedback on a live chart, with the research linked underneath |
 
 #### Earlier
